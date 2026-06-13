@@ -1,0 +1,73 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Gradle
+.gradle/
+build/
+dist/
+
+# IDEA
+.idea/
+*.ipr
+*.iml
+*.iws
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+tmp/
+*.tmp
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Visual Studio Code
+.vscode/
+.vscode
+*.code-workspace
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Spring Boot
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+*.war
+*.nar
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Application Logs
+logs/
+*.log
+
+# Misc
+*.pid
+*.seed
+*.pid.lock

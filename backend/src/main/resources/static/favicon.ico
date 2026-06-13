@@ -1,0 +1,3 @@
+# Este es un archivo favicon.ico vacío para evitar errores 404
+# Spring Boot busca automáticamente favicon.ico en resources/static/
+# Este archivo evita el error "No static resource favicon.ico"

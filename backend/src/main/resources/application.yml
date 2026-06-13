@@ -1,0 +1,87 @@
+spring:
+  application:
+    name: productos-api
+    version: 1.0.0
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/vertex_db
+    username: postgres
+    password: Utec123
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+        jdbc:
+          batch_size: 20
+        order_inserts: true
+        order_updates: true
+        use_sql_comments: true
+    show-sql: false
+    open-in-view: false
+
+  jackson:
+    serialization:
+      indent-output: true
+      write-dates-as-timestamps: false
+    default-property-inclusion: non_null
+
+  web:
+    resources:
+      static-locations: classpath:/static/
+      cache:
+        period: 3600
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
+  error:
+    include-message: always
+    include-binding-errors: always
+    include-stacktrace: on_param
+    include-exception: false
+
+logging:
+  level:
+    root: INFO
+    com.utec.productos: DEBUG
+    org.springframework.web: INFO
+    org.springframework.security: INFO
+    org.springframework.web.servlet.resource: WARN  # Reducir logs de recursos estáticos
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+
+# Configuración de Swagger/OpenAPI
+springdoc:
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
+    operations-sorter: method
+    tags-sorter: alpha
+  api-docs:
+    path: /v3/api-docs
+
+# Configuración de la aplicación
+app:
+  openapi:
+    dev-url: http://localhost:8080
+    prod-url: https://api.productos.com
+
+# Configuración de información de la aplicación
+info:
+  app:
+    name: Productos API
+    description: API RESTful para gestión de Productos
+    version: 1.0.0
+    encoding: @project.build.sourceEncoding@
+    java:
+      source: 21
+      target: 21

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Recurse \"c:\\\\Users\\\\Alejandro\\\\Desktop\\\\UTEC\\\\Diseño de software\\\\Semana 07\\\\proy2_crud\\\\backend\\\\src\")",
+      "Bash(Select-Object FullName)"
+    ]
+  }
+}

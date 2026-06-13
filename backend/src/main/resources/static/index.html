@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos API - UTEC</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: white;
+        }
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+        }
+        h1 {
+            margin-bottom: 0.5rem;
+            font-size: 2.5rem;
+        }
+        .subtitle {
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background: #45a049;
+        }
+        .info {
+            margin-top: 2rem;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        .redirect {
+            margin-top: 1rem;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+    </style>
+    <script>
+        // Redireccionar automáticamente después de 3 segundos
+        setTimeout(function() {
+            window.location.href = '/swagger-ui.html';
+        }, 3000);
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Productos API</h1>
+        <p class="subtitle">API RESTful con Spring Boot 3.2, Java 21 y PostgreSQL</p>
+
+        <a href="/swagger-ui.html" class="btn">📖 Ver Documentación API</a>
+
+        <div class="info">
+            <p><strong>Estado:</strong> ✅ API Ejecutándose</p>
+            <p><strong>Versión:</strong> 1.0.0</p>
+            <p><strong>Framework:</strong> Spring Boot 3.2</p>
+            <p><strong>Base de Datos:</strong> PostgreSQL 17+</p>
+        </div>
+
+        <div class="redirect">
+            Redirigiendo automáticamente a Swagger UI en 3 segundos...
+        </div>
+    </div>
+</body>
+</html>

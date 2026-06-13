@@ -1,0 +1,15 @@
+# Configuración para desarrollo local
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/productos_db_dev
+    username: postgres
+    password: password
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+
+logging:
+  level:
+    com.utec.productos: DEBUG
+    org.hibernate.SQL: DEBUG
